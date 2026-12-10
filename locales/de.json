@@ -11,5 +11,6 @@
   "checkout.title": "Deine Bestellung",
   "checkout.shipping": "Versand",
   "checkout.total": "Gesamt",
-  "checkout.button": "Bestellen"
+  "checkout.button": "Bestellen",
+  "nav.pricing": "Preise"
 }

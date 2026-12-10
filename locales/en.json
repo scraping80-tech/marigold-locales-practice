@@ -11,5 +11,6 @@
   "checkout.title": "Your order",
   "checkout.shipping": "Shipping",
   "checkout.total": "Total",
-  "checkout.button": "Place order"
+  "checkout.button": "Place order",
+  "nav.pricing": "Pricing"
 }

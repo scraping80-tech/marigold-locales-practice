@@ -11,5 +11,6 @@
   "checkout.title": "Votre commande",
   "checkout.shipping": "Livraison",
   "checkout.total": "Montant total",
-  "checkout.button": "Passer la commande"
+  "checkout.button": "Passer la commande",
+  "nav.pricing": "Tarifs"
 }
